@@ -30,7 +30,7 @@ export const projects: Project[] = [
     techStack: [
       projectTech.python,
       projectTech.pandas,
-      projectTech.numpy,
+      projectTech.numpy,         
       projectTech.sciktlearn,
       projectTech.excel,
       projectTech.MySQL,
@@ -125,7 +125,7 @@ export const projects: Project[] = [
   },
   {
     name: "U.S. Defense Investment Analysis",
-    imgSrc: "/projects/work-in-progress.png",
+    imgSrc: "/projects/defense.png",
     description: "focuses on publicly available U.S. government financial and defense-related information associated with the Western Pacific and Southeast Asian region.",
     about: "U.S Defense Investment Analysis in the Philippines.",
     features: [
@@ -142,8 +142,6 @@ export const projects: Project[] = [
       projectTech.zed,
       projectTech.Git,
       projectTech.Github,
-
-
     ],
     liveLink: "",
     githubLink: "https://github.com/WatchTheory/us-defense-investment",
