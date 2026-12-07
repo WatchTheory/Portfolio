@@ -124,24 +124,29 @@ export const projects: Project[] = [
     githubLink: "https://github.com/WatchTheory/Netflix-Analysis",
   },
   {
-    name: "Databricks Project",
+    name: "U.S. Defense Investment Analysis",
     imgSrc: "/projects/work-in-progress.png",
-    description: "Will update when more details are available. Check back soon for more updates",
-    about: "Project is currently in progress.",
+    description: "focuses on publicly available U.S. government financial and defense-related information associated with the Western Pacific and Southeast Asian region.",
+    about: "U.S Defense Investment Analysis in the Philippines.",
     features: [
-      "Coming soon"
+      "Analyzes publicly available U.S. government financial and defense-related information associated with the Western Pacific and Southeast Asian region.",
+      "Researched and compiled publicly reported U.S. defense funding for nine Enhanced Defense Cooperation Agreement (EDCA) sites in the Philippines (FY2016–2023) from CSIS/AMTI, CRS, and The Diplomat; reconciled sources in Excel into three CSVs with a data dictionary recording the source of each figure.",
+      "Built a Power BI dashboard with a cohort slicer, site map, allocation chart, and distance-to-Taiwan comparisons to show reported investment by site, purpose, and funding status.",
+      "Documented assumptions and judgment calls on incomplete data; recorded the four sites with no findable figures as missing rather than zero.",
     ],
     techStack: [
-      projectTech.python,
-      projectTech.numpy,
-      projectTech.pandas,
-      projectTech.mathplot,
-      projectTech.Plotly,
-      projectTech.SQLite,
-      projectTech.databricks,
+      projectTech.excel,
+      projectTech.ChatGPT,
+      projectTech.Research,
+      projectTech.powerbi,
+      projectTech.zed,
+      projectTech.Git,
+      projectTech.Github,
+
+
     ],
     liveLink: "",
-    githubLink: "",
+    githubLink: "https://github.com/WatchTheory/us-defense-investment",
   },
 
 

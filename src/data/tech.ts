@@ -43,7 +43,6 @@ export const frontendSkills: TechItem[] = [
 
   { name: "Tableau", icon: "/tech/tableau.svg" },
   { name: "Power BI", icon: "/tech/powerbi.svg" },
-
   { name: "Excel", icon: "/tech/excel.svg" },
 
   { name: "Streamlit", icon: "/tech/streamlit.svg" },
@@ -52,6 +51,13 @@ export const frontendSkills: TechItem[] = [
 
   { name: "Temerial", icon: "/tech/ghostty.svg" },
   { name: "Bash", icon: "/tech/Bash.svg" },
+
+  { name: "ChatGPT", icon: "/tech/chatgpt.svg" },
+  { name: "Research", icon: "/tech/research.svg" },
+  { name: "Zed", icon: "/tech/zed.svg" },
+  { name: "Research", icon: "/tech/research.svg" },
+
+
 
   // {
   //   name: "CSS",
@@ -208,4 +214,11 @@ export const projectTech = {
     darkIcon: "/tech/execa-dark.svg",
   },
   docker: { name: "Docker", icon: "/tech/docker.svg" },
+  Git: { name: "Git", icon: "/tech/git.svg" },
+  Github: { name: "GitHub", icon: "/tech/github.svg" },
+  ChatGPT: { name: "ChatGPT", icon: "/tech/chatgpt.svg" },
+  Research: { name: "Research", icon: "/tech/research.svg" },
+  zed: { name: "Zed", icon: "/tech/zed.svg" },
+  
+
 } as const;
