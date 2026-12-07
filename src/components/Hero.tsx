@@ -62,7 +62,7 @@ const Hero = () => {
 
         <motion.div variants={itemVariants} className="space-y-5 sm:space-y-6">
           <h1 className="max-w-full text-[1.7rem] font-normal tracking-tight leading-tight sm:text-[2.05rem] md:text-[2.15rem]">
-            Data Analyst & Data Scientist -{" "}
+            Data Analyst & AI Research Analyst -{" "}
             <span className="text-[0.95em] font-light text-muted-foreground sm:text-[0.96em]">
               Insight That Moves the Needle.
             </span>
